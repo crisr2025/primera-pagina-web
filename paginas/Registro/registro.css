@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #3a7bd5, #00d2ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.registro-container {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 360px;
+}
+
+.registro-form h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.registro-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.registro-form input:focus {
+  border-color: #2d89ef;
+  outline: none;
+}
+
+.registro-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2d89ef;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.registro-form button:hover {
+  background-color: #1b5fa7;
+}
+
+.msg {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.msg a {
+  color: #2d89ef;
+  text-decoration: none;
+  font-weight: 500;
+}
